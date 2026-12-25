@@ -153,9 +153,6 @@ public class ArtifactDeployerManager {
                 remotePaths.addAll(createdDirectories);
             }
         }
-        if (remotePaths.isEmpty()) {
-            return;
-        }
         StringBuilder message = new StringBuilder(String.format(
                 "Can't delete the remote artifacts of %s because its workspace is unavailable, for instance because "
                         + "the node that ran it no longer exists or is offline. %d remote path(s) were left:",
